@@ -1,6 +1,6 @@
 ---
 layout: simple
-description: Opportunity grants cover travel, hotel or ticket costs for people who couldn't otherwise attend PyCon Portugal 2027. Applications open on 1 December 2026.
+description: Opportunity grants cover travel, hotel or ticket costs for people who couldn't otherwise attend PyCon Portugal 2027. Applications are open.
 ---
 
 ## Opportunity Grants

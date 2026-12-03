@@ -30,6 +30,8 @@ EVENT = {
     "tickets": "https://pretix.evolutio.pt/evolutio/pyconpt2027/",
     "cfp": "https://pretalx.evolutio.pt/pycon-portugal-2027/cfp",
     "pretalx": "https://pretalx.evolutio.pt/pycon-portugal-2027/",
+    "volunteers": "https://docs.google.com/forms/d/e/1FAIpQLSdl42J42YQRNalR7LSH0xaCEyGhpmvCCgLCTSGmiYPXGevuyg/viewform",
+    "grants": "https://docs.google.com/forms/d/e/1FAIpQLSfXTx4fPEOIkclwPKySR1XKo9cV9ddqgzKFIb6jHway7SvhoA/viewform",
     "github": "https://github.com/pyconpt/2027",
 }
 

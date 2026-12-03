@@ -12,8 +12,6 @@ This list of individuals is still growing. Nonetheless, these are our sincerest 
 * David Vaz
 * Felipe Valverde
 * Frederico Rodrigues
-* Gonçalo Sousa
-* Isabella Colombarolli
 * Luis Vaz
 * Miguel Magalhães
 * Rodrigo Girão

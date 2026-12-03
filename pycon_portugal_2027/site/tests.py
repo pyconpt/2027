@@ -200,6 +200,16 @@ def test_cfp_page_button_follows_the_cfp(client, monkeypatch, now, button):
 
 
 @pytest.mark.parametrize(
+    ("url", "form"),
+    [("/", "volunteers"), ("/", "grants"), ("/about/contact/", "volunteers"), ("/information/grants/", "grants")],
+)
+def test_pages_link_to_the_application_forms(client, url, form):
+    html = client.get(url).content.decode()
+    assert f'href="{context_processors.EVENT[form]}" target="_blank" rel="noopener"' in html
+    assert "[[" not in html
+
+
+@pytest.mark.parametrize(
     ("today", "done"),
     [
         (dt.date(2026, 11, 15), 0),
