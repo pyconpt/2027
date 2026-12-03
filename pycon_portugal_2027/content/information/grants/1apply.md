@@ -14,6 +14,8 @@ Lastly, we know that some of you reading this will doubt whether it's right and 
 
 With our limited funds, we can't promise you will receive a grant, but if you're not sure, **we encourage you to apply**. If you're uncomfortable with other people knowing you received a grant, you don't have to tell them - our policy is to never publicly identify grant applicants or recipients without their explicit permission.
 
-**Grant applications open on 1 December 2026.** The application form and the deadline will be published on this page. Note that if you need a grant, you must apply before the deadline. Speakers are automatically entitled to a ticket.
+**Grant applications are open.** The deadline will be published on this page. Note that if you need a grant, you must apply before the deadline. Speakers are automatically entitled to a ticket.
+
+[[grant_button]]
 
 If you have questions, you can write to [2027@pycon.pt](mailto:2027@pycon.pt).

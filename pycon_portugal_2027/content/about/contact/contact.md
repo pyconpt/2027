@@ -16,7 +16,9 @@ Having trouble reaching us by email? Please send us a bug report to [pyconpt@goo
 
 ## Volunteers
 
-Do you want to see what's behind the curtain? Volunteer applications for 2027 will open in early 2027. If you can't wait, write to [2027@pycon.pt](mailto:2027@pycon.pt).
+Do you want to see what's behind the curtain? Volunteer applications for 2027 are open. If you have questions, write to [2027@pycon.pt](mailto:2027@pycon.pt).
+
+[[volunteer_button]]
 
 ## Freebies
 
