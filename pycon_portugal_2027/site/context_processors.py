@@ -45,6 +45,7 @@ SITE_MENU = {
         "Leiria": "/information/leiria/",
         "Venue": "/information/venue/",
         "Grants": "/information/grants/",
+        "Visa": "/information/visa/",
         "Hospitality": "/information/hospitality/",
         "Party": "/information/party/",
         "T-shirts": "/information/t-shirts/",
