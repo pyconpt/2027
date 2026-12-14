@@ -11,13 +11,13 @@ These are some frequently asked questions. Kindly [contact us](/about/contact/) 
 From 22 to 24 April 2027 in Leiria, Portugal, hosted by ULO – Universidade de Leiria e do Oeste. Learn more about [Leiria](../leiria/) and the [venue](../venue/).
 
 **👉 Do I need a visa to visit Leiria, Portugal?**
-This depends on the country you are traveling from. Some countries don't require a visa to enter Portugal, while others do. You can find out if you need a visa using this [link](https://vistos.mne.gov.pt/en/short-stay-visas-schengen/general-information/who-needs-a-visa/). If your country is listed, then you need a visa. If not, no visa is required.
+This depends on the country you are traveling from. Some countries don't require a visa to enter Portugal, while others do. You can find out if you need a visa using this [link](https://vistos.mne.gov.pt/en/short-stay-visas-schengen/general-information/who-needs-a-visa/). If your country is listed, then you need a visa. If not, no visa is required. Our [visa](../visa/) page explains when and where to apply.
 
 **👉 What are the ticket prices for PyCon Portugal?**
 For all information regarding tickets, please check [Tickets](https://pretix.evolutio.pt/evolutio/pyconpt2027/).
 
 **👉 Do you provide invitation letters to assist with visa applications?**
-Yes, the organizers of PyCon Portugal offer invitation letters to assist with travel arrangements. Contact us to request one.
+Yes, the organizers of PyCon Portugal offer invitation letters to assist with travel arrangements. See the [visa](../visa/) page for how to request one.
 
 **👉 How do I apply for a grant for PyCon Portugal?**
 For all information regarding grants, please check [Grants](../grants/).
