@@ -209,6 +209,14 @@ def test_pages_link_to_the_application_forms(client, url, form):
     assert "[[" not in html
 
 
+def test_sponsorship_page_links_to_the_brochure(client):
+    html = client.get("/sponsors/sponsorship/").content.decode()
+    brochure = re.search(r'href="(/static/files/[^"]+\.pdf)"', html).group(1)
+    response = client.get(brochure)
+    assert response.status_code == 200
+    assert response["Content-Type"] == "application/pdf"
+
+
 @pytest.mark.parametrize(
     ("today", "done"),
     [
