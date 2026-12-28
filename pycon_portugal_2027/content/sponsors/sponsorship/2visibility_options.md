@@ -6,7 +6,9 @@ layout: simple
 
 We have made a large sponsorship menu to invite all to contribute and to give you the opportunity to customise your support.
 
-The following table highlights the main sponsor levels. The detailed sponsorship brochure for 2027 will be published here soon; in the meantime, ask us for it at [sponsors@pycon.pt](mailto:sponsors@pycon.pt).
+The following table highlights the main sponsor levels. The sponsorship brochure has everything each package includes, along with custom sponsorship options.
+
+<p class="md__cta"><a class="btn btn--magenta" href="/static/files/pycon-portugal-2027-sponsorship-brochure.pdf" target="_blank" rel="noopener">Sponsorship brochure (PDF, 8.5 MB) <span aria-hidden="true">→</span></a></p>
 
 <table>
   <thead>
