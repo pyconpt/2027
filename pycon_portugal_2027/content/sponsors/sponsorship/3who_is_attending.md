@@ -10,6 +10,6 @@ This is a conference for software developers, DevOps, entrepreneurs, marketeers,
 The attendees are a mixed crowd with various professional positions and levels. Approximately half are newcomers.
 
 
-We have room for an unlimited number of attendees. The physical events usually have an attendance of 400 persons.
+We have room for an unlimited number of attendees. The physical events usually have an attendance of 200 persons.
 
 <hr class="blue-line">
