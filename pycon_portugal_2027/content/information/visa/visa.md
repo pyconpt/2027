@@ -25,8 +25,8 @@ We issue invitation letters to help with visa applications. A letter confirms th
 
 To ask for one:
 
-1. Get your [ticket](https://pretix.evolutio.pt/evolutio/pyconpt2027/){:target="_blank"} first. Speakers and grant recipients can ask as soon as they are confirmed.
-2. Write to [2027@pycon.pt](mailto:2027@pycon.pt) with your full name as written in your passport, your nationality, your passport number and your ticket order code.
+1. Get your [ticket](https://pretix.evolutio.pt/evolutio/pyconpt2027/){:target="_blank"} first. Speakers and grant recipients can ask as soon as they are confirmed: if you don't have an order code yet, write to [2027@pycon.pt](mailto:2027@pycon.pt).
+2. Fill in the [invitation letter request form](https://docs.google.com/forms/d/e/1FAIpQLSfnvZ7vA6ex-Ge9H2__tm54es5iXoFgrMZTgkElPk7YXp4huA/viewform){:target="_blank"}, with your details as written in your passport and your ticket order code.
 
 Please keep in mind:
 
