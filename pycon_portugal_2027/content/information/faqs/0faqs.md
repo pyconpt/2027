@@ -17,7 +17,7 @@ This depends on the country you are traveling from. Some countries don't require
 For all information regarding tickets, please check [Tickets](https://pretix.evolutio.pt/evolutio/pyconpt2027/).
 
 **👉 Do you provide invitation letters to assist with visa applications?**
-Yes, the organizers of PyCon Portugal offer invitation letters to assist with travel arrangements. See the [visa](../visa/) page for how to request one.
+Yes, the organizers of PyCon Portugal offer invitation letters to assist with travel arrangements. Once you have your ticket, fill in the [invitation letter request form](https://docs.google.com/forms/d/e/1FAIpQLSfnvZ7vA6ex-Ge9H2__tm54es5iXoFgrMZTgkElPk7YXp4huA/viewform){:target="_blank"}. See the [visa](../visa/) page for what the letter does and doesn't cover.
 
 **👉 How do I apply for a grant for PyCon Portugal?**
 Fill in the [grant application form](https://docs.google.com/forms/d/e/1FAIpQLSfXTx4fPEOIkclwPKySR1XKo9cV9ddqgzKFIb6jHway7SvhoA/viewform){:target="_blank"}. Our funds are limited, so we can't promise you will receive a grant. You can read more about the grants on the [grants](../grants/) page.
