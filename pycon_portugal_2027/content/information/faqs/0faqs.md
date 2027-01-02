@@ -20,7 +20,7 @@ For all information regarding tickets, please check [Tickets](https://pretix.evo
 Yes, the organizers of PyCon Portugal offer invitation letters to assist with travel arrangements. See the [visa](../visa/) page for how to request one.
 
 **👉 How do I apply for a grant for PyCon Portugal?**
-For all information regarding grants, please check [Grants](../grants/).
+Fill in the [grant application form](https://docs.google.com/forms/d/e/1FAIpQLSfXTx4fPEOIkclwPKySR1XKo9cV9ddqgzKFIb6jHway7SvhoA/viewform){:target="_blank"}. Our funds are limited, so we can't promise you will receive a grant. You can read more about the grants on the [grants](../grants/) page.
 
 **👉 What should I do if my visa is refused but I already bought tickets?**
 Hopefully, this doesn't happen. If it does, please email us at [2027@pycon.pt](mailto:2027@pycon.pt), and our team will get back to you.
